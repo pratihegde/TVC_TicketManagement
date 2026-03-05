@@ -1,0 +1,11 @@
+<svg width="320" height="90" viewBox="0 0 320 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="90" rx="10" fill="#F5F0E8"/>
+  <text x="20" y="25" fill="#1A3D2B" font-family="DM Sans, sans-serif" font-size="12" font-weight="700" letter-spacing="4">THE</text>
+  <text x="20" y="62" fill="#111827" font-family="DM Sans, sans-serif" font-size="58" font-weight="800">vegan</text>
+  <text x="20" y="84" fill="#1F2937" font-family="DM Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="6">COMMUNITY</text>
+  <path d="M138 8C145 7 152 10 155 18C149 18 143 16 138 8Z" fill="#84CC16"/>
+  <path d="M148 10C157 14 161 22 161 30C153 28 146 20 148 10Z" fill="#65A30D"/>
+  <circle cx="284" cy="45" r="21" fill="#FEC53D"/>
+  <path d="M267 58C272 46 282 39 295 36" stroke="#1A3D2B" stroke-width="3" stroke-linecap="round"/>
+</svg>
+

@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #12291d;
+  background: #f5f0e8;
+  font-family: "DM Sans", sans-serif;
+  color-scheme: light;
+}
+
+:root.dark {
+  color: #e7f1ea;
+  background: #0d1712;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(143, 188, 143, 0.28), transparent 40%),
+    radial-gradient(circle at bottom left, rgba(26, 61, 43, 0.14), transparent 35%),
+    #f5f0e8;
+  color: inherit;
+}
+
+:root.dark body {
+  background:
+    radial-gradient(circle at top right, rgba(143, 188, 143, 0.12), transparent 40%),
+    radial-gradient(circle at bottom left, rgba(26, 61, 43, 0.22), transparent 35%),
+    #0d1712;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Playfair Display", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.glass-panel {
+  background-color: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(6px);
+}
+
+:root.dark .glass-panel {
+  background-color: rgba(19, 29, 23, 0.82);
+  border-color: rgba(143, 188, 143, 0.2) !important;
+}
+
+:root.dark .bg-white,
+:root.dark .bg-white\/80,
+:root.dark .bg-white\/85 {
+  background-color: rgba(23, 34, 27, 0.95) !important;
+}
+
+:root.dark .text-forest,
+:root.dark .text-forest\/80,
+:root.dark .text-forest\/70,
+:root.dark .text-forest\/65,
+:root.dark .text-forest\/60 {
+  color: #e7f1ea !important;
+}
+
+:root.dark .border-forest\/10,
+:root.dark .border-forest\/15,
+:root.dark .border-forest\/20,
+:root.dark .border-white\/70 {
+  border-color: rgba(143, 188, 143, 0.28) !important;
+}
